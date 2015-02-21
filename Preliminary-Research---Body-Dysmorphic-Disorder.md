@@ -1,7 +1,7 @@
 #Source 1: Westernization: The Role of Mass Media on Body Image and Eating Disorders
 Research Paper. Writers are: a PhD holder and a doctor in a psychiatric hospital. Should be reliable. Can make use of the references within the article for further research. 
 
-Quite relevant, esp 4th paragraph: Homogenisation processes of the body ideal regarding physical beauty in different cultures, and 5th paragraph: Exploring trends in male body dissatisfaction, appropriate instrument measure and its association with mass media effects. 
+Quite relevant, esp 4th paragraph: "Homogenisation processes of the body ideal regarding physical beauty in different cultures", and 5th paragraph: "Exploring trends in male body dissatisfaction, appropriate instrument measure and its association with mass media effects". 
 
 [Link](http://cdn.intechopen.com/pdfs/29049/InTech-Westernization_the_role_of_mass_media_on_body_image_and_eating_disorders.pdf)
 
