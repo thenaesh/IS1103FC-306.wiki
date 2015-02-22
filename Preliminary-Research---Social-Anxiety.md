@@ -1,0 +1,1 @@
+[Social technology restriction alters state-anxiety but not autonomic activity in humans](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC3233851/)
