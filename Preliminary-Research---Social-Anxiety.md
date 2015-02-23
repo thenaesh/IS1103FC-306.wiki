@@ -25,3 +25,8 @@ _Abstract: This study examined teens' use of socially interactive technologies (
 Article by a graduate student of media psychology. May not be as reliable as a full-fledged, peer-reviewed academic paper, but seems well-researched. Claims, with substantiation, that technology like social networking sites can often be beneficial to the socially anxious.
 
 Doesn't talk about how social anxiety is exacerbated by technology, though. Could it be possible that technology is both the cause and the cure for this disorder?
+
+#Additional Sources 
+[1](http://eprints.ibu.edu.ba/2389/1/7.%20Sisman,%20Yoruk,%20Eleren.pdf)
+[2](http://digitalcommons.conncoll.edu/cgi/viewcontent.cgi?article=1030&context=psychhp)
+[3](http://www.psychologicalscience.org/index.php/publications/observer/2013/may-june-13/social-anxiety-in-the-age-of-social-networks.html)
