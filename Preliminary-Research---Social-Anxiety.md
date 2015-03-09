@@ -30,3 +30,8 @@ Doesn't talk about how social anxiety is exacerbated by technology, though. Coul
 [1](http://eprints.ibu.edu.ba/2389/1/7.%20Sisman,%20Yoruk,%20Eleren.pdf)
 [2](http://digitalcommons.conncoll.edu/cgi/viewcontent.cgi?article=1030&context=psychhp)
 [3](http://www.psychologicalscience.org/index.php/publications/observer/2013/may-june-13/social-anxiety-in-the-age-of-social-networks.html)
+
+#Focus: FOMO 
+##TED Talks 
+#####[Bobby Mook @TEDxUNC](https://www.youtube.com/watch?v=1mZAQC9djPE)
+#####[Priya Parker @TEDxCambridge](https://www.youtube.com/watch?v=P6w7Eq7YhL8)
