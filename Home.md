@@ -10,6 +10,7 @@ We can use this page to discuss and document our research and trawls, leaving th
 3. [Kleptomania](https://github.com/thenaesh/IS1103FC-306/wiki/Preliminary-Research---Kleptomania)
 4. [Stalker Tendencies](https://github.com/thenaesh/IS1103FC-306/wiki/Preliminary-Research---Stalker-Tendencies)
 5. [Social Anxiety](https://github.com/thenaesh/IS1103FC-306/wiki/Preliminary-Research---Social-Anxiety)
+6. [FOMO](https://github.com/thenaesh/IS1103FC-306/wiki/Fear-of-Missing-Out)
 
 ## Statement of Objective
 ### Video Game Addiction
