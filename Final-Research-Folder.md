@@ -2,8 +2,8 @@
 "[Title of Article]""(URL)"
 (1-Sentence summary for use )
 
-#Articles/Scientific Journals 
+##Articles/Scientific Journals 
 
-#Statistics 
+##Statistics 
 
-#Case-Studies 
+##Case-Studies 
