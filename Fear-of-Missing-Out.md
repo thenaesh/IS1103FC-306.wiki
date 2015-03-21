@@ -9,5 +9,5 @@ to a psychological dependence, and that being without the device
 may cause an anxiety state."
 "possible explanation for the anxiety felt by heavy
 WMD users is the concept of ‘‘fear of missing out’’ "
--link between anxiety ( from having use of WMD taken away -possible nomophobia) and fomo
-note: WMD = wireless mobile device
+-link between anxiety ( from having use of WMD taken away -possible nomophobia) and fomo.
+Note: WMD = wireless mobile device
