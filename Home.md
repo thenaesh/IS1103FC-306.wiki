@@ -1,6 +1,7 @@
 # IS1103FC-306 Wiki Page
 
 Definition of Psychological Disorder: a mental or behavioral pattern or anomaly that causes either suffering or an impaired ability to function in ordinary life 
+Definition of FOMO: excessive fear of missing out on experiences, pervasive fear that others may be having rewarding experiences without them
 
 
 ## Purpose
