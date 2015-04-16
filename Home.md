@@ -1,5 +1,7 @@
 # IS1103FC-306 Wiki Page
 
+Definition of Psychological Disorder: a mental or behavioral pattern or anomaly that causes either suffering or an impaired ability to function in ordinary life 
+
 
 ## Purpose
 We can use this page to discuss and document our research and trawls, leaving the actual Git repo for the text files or LaTeX sources for the deliverables.
